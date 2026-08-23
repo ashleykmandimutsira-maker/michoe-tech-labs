@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block title %}
+About | Michoe Tech Labs
+{% endblock %}
+
+{% block content %}
+<main class="about-page">
+    <!-- Introductory company statement and founder profile. -->
+    <section class="about-hero" aria-labelledby="about-heading">
+        <div>
+            <p class="eyebrow">Inside the lab</p>
+            <h1 id="about-heading">Curiosity is where useful technology begins.</h1>
+            <p class="about-hero-lede">Michoe Tech Labs is a growing Data Science and Artificial Intelligence company building practical, people-centred technology for the future.</p>
+        </div>
+        <div class="founder-card">
+            <img src="{{ url_for('static', filename='images/Ceo.jpg') }}" alt="Ashley K. Mandimutsira, CEO of Michoe Tech Labs">
+            <div>
+                <p class="eyebrow">Founder &amp; CEO</p>
+                <h2>Ashley K. Mandimutsira</h2>
+                <p>Building from Zimbabwe with a global outlook.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company origin story and founding motivation. -->
+    <section class="about-story" aria-labelledby="story-heading">
+        <div class="about-section-label">
+            <p class="eyebrow">01 / Our story</p>
+            <span>From student vision<br>to technology lab</span>
+        </div>
+        <div class="about-story-copy">
+            <h2 id="story-heading">Learning, experimenting, and building with purpose.</h2>
+            <p>Michoe Tech Labs was founded by Ashley K. Mandimutsira, a student at the National University of Science and Technology (NUST). Inspired by the power of data, intelligent systems and creative problem-solving, Ashley founded the company with a clear ambition: to turn AI ideas into products that make a real difference.</p>
+            <p>What began as a student-driven vision is developing into a technology lab focused on learning, experimentation and excellence. We believe that well-designed AI should be useful, responsible and accessible.</p>
+        </div>
+    </section>
+
+    <!-- Core capabilities offered by the technology lab. -->
+    <section class="about-capabilities" aria-labelledby="capabilities-heading">
+        <div class="about-section-label">
+            <p class="eyebrow">02 / What we create</p>
+            <span>Practical tools.<br>Meaningful outcomes.</span>
+        </div>
+        <div>
+            <h2 id="capabilities-heading">Technology should make the next decision clearer.</h2>
+            <div class="capability-grid">
+                <article><span>01</span><h3>Intelligent applications</h3><p>AI-related products designed around real people and useful outcomes.</p></article>
+                <article><span>02</span><h3>Data analysis tools</h3><p>Data-driven solutions that help people and organisations make better decisions.</p></article>
+                <article><span>03</span><h3>Automation solutions</h3><p>Thoughtful digital systems that reduce repetitive work and create room for progress.</p></article>
+                <article><span>04</span><h3>Digital products</h3><p>Focused web experiences that turn promising ideas into something people can use.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future direction and route into the contact experience. -->
+    <section class="about-future" aria-labelledby="future-heading">
+        <div>
+            <p class="eyebrow">03 / Looking ahead</p>
+            <h2 id="future-heading">African students and innovators can shape the global AI future.</h2>
+        </div>
+        <div>
+            <p>As Michoe Tech Labs grows, our goal is to keep excelling through continuous learning, innovation and meaningful collaboration. We are committed to building technology that reflects curiosity, quality and the belief that African students and innovators can shape the global AI future.</p>
+            <a class="home-primary-action" href="{{ url_for('contact') }}">Work with us <span aria-hidden="true">→</span></a>
+        </div>
+    </section>
+</main>
+{% endblock %}

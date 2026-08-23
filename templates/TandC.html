@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}
+    Terms and Conditions | Michoe Tech Labs
+{% endblock %}
+
+
+{% block content %}
+<main class="terms-page">
+    <!-- Terms heading and last-updated information. -->
+    <header class="terms-header">
+        <p class="eyebrow">The important details</p>
+        <h1>Terms and Conditions</h1>
+        <p class="terms-intro">Review the guidelines for using Michoe Tech Labs products, services, and information.</p>
+        <p class="terms-date"><strong>Last updated:</strong> July 15, 2026</p>
+    </header>
+
+    <!-- Search, expand/collapse, and print controls for the policy content. -->
+    <div class="terms-toolbar" aria-label="Terms controls">
+        <label class="terms-search">
+            <span aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search terms</span>
+            <input type="search" placeholder="Search these terms" data-terms-search>
+        </label>
+        <div class="terms-actions">
+            <button type="button" class="terms-button" data-expand-all>Expand all</button>
+            <button type="button" class="terms-button" data-print-terms>Print</button>
+        </div>
+    </div>
+
+    <!-- Two-column layout containing section navigation and policy text. -->
+    <div class="terms-layout">
+        <aside class="terms-nav" aria-label="Terms sections">
+            <p class="terms-nav-title">On this page</p>
+            <nav>
+                <a href="#services">Our services</a>
+                <a href="#acceptable-use">Acceptable use</a>
+                <a href="#accounts">Accounts and information</a>
+                <a href="#intellectual-property">Intellectual property</a>
+                <a href="#payments">Payments and third-party services</a>
+                <a href="#liability">Disclaimers and liability</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#changes">Changes to these terms</a>
+                <a href="#contact-us">Contact us</a>
+            </nav>
+        </aside>
+
+        <!-- Expandable legal sections are managed by terms.js. -->
+        <section class="terms-content" aria-label="Terms and Conditions content">
+            <p class="terms-welcome">Welcome to Michoe Tech Labs. By accessing our website or using our services, you agree to these Terms and Conditions.</p>
+            <div class="terms-list" data-terms-list>
+                <details id="services" class="terms-section" open><summary><span>1</span><strong>Our services</strong></summary><p>Michoe Tech Labs provides technology-related products, services, information and support. We may change, suspend or discontinue any part of our services at any time.</p></details>
+                <details id="acceptable-use" class="terms-section"><summary><span>2</span><strong>Acceptable use</strong></summary><p>You must use our website and services lawfully and responsibly. You must not attempt to gain unauthorised access, interfere with the website, introduce harmful code, or use our services to violate another person's rights.</p></details>
+                <details id="accounts" class="terms-section"><summary><span>3</span><strong>Accounts and information</strong></summary><p>If you create an account or provide information to us, you are responsible for keeping that information accurate and for protecting your login details. Please notify us promptly if you believe your account has been used without permission.</p></details>
+                <details id="intellectual-property" class="terms-section"><summary><span>4</span><strong>Intellectual property</strong></summary><p>Unless otherwise stated, the content, branding, software, designs and materials on this website belong to Michoe Tech Labs or its licensors. You may not copy, modify, distribute or commercially use them without our written permission.</p></details>
+                <details id="payments" class="terms-section"><summary><span>5</span><strong>Payments and third-party services</strong></summary><p>Where a service has a fee, applicable prices and payment terms will be provided before purchase. Third-party tools, links and services are governed by their own terms, and Michoe Tech Labs is not responsible for their content or availability.</p></details>
+                <details id="liability" class="terms-section"><summary><span>6</span><strong>Disclaimers and liability</strong></summary><p>Our website and services are provided on an "as available" basis. To the extent permitted by law, Michoe Tech Labs does not guarantee that they will always be uninterrupted, secure or error-free. We are not liable for indirect, incidental or consequential losses arising from your use of the website or services.</p></details>
+                <details id="privacy" class="terms-section"><summary><span>7</span><strong>Privacy</strong></summary><p>Our handling of personal information is described in our <a href="{{ url_for('privacy') }}">Privacy Policy</a>. By using our website, you acknowledge that we may process information in line with that policy and applicable law.</p></details>
+                <details id="changes" class="terms-section"><summary><span>8</span><strong>Changes to these terms</strong></summary><p>We may update these Terms and Conditions from time to time. The updated version will be posted on this page with a revised date. Continued use of our website or services after an update means you accept the revised terms.</p></details>
+                <details id="contact-us" class="terms-section"><summary><span>9</span><strong>Contact us</strong></summary><p>If you have questions about these Terms and Conditions, please contact Michoe Tech Labs through the <a href="{{ url_for('contact') }}">contact page</a> on this website.</p></details>
+            </div>
+            <p class="terms-no-results" data-terms-empty hidden>No matching sections found.</p>
+        </section>
+    </div>
+</main>
+<!-- Floating control for returning to the top of the long policy page. -->
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>↑</button>
+{% endblock %}
+
+{% block scripts %}
+<!-- Terms search, accordion, print, and back-to-top behavior. -->
+<script src="{{ url_for('static', filename='js/terms.js') }}" defer></script>
+{% endblock %}

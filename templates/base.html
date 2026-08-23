@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>{% block title %}| Michoe Tech Labs{% endblock %}</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body>
+    <header class="site-header">
+        <a class="site-brand" href="{{ url_for('home') }}" aria-label="Michoe Tech Labs home">
+            <img src="{{ url_for('static', filename='images/footer.png') }}" alt="Michoe Tech Labs logo">
+            <span>Michoe Tech Labs</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('home') }}#about">About</a>
+            <a href="{{ url_for('home') }}#solutions">Solutions</a>
+            <a href="{{ url_for('home') }}#projects">Projects</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+        {% block content %}
+        {% endblock %}
+
+    <footer class="footer">
+    <div class="footer-brand">
+        <img src="{{ url_for('static', filename='images/footer.png') }}" alt="Footer Logo"
+        >
+        <span>© 2026 Michoe Tech Labs. All Rights Reserved.</span>
+        <a href="{{ url_for('terms') }}">Terms and Conditions</a>
+        <a href="{{ url_for('privacy') }}">Privacy Policy</a>
+    </div>
+ </footer>
+
+    {% block scripts %}{% endblock %}
+    <script src="{{ url_for('static', filename='js/site.js') }}" defer></script>
+
+</body>
+</html>

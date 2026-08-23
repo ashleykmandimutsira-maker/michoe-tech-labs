@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Privacy Policy | Michoe Tech Labs{% endblock %}
+
+{% block content %}
+<main class="terms-page">
+    <!-- Privacy policy heading and update date. -->
+    <header class="terms-header">
+        <p class="eyebrow">Your information</p>
+        <h1>Privacy Policy</h1>
+        <p class="terms-intro">This policy explains how Michoe Tech Labs handles information shared through this website.</p>
+        <p class="terms-date"><strong>Last updated:</strong> July 15, 2026</p>
+    </header>
+
+    <!-- Expandable privacy sections reuse the terms page presentation. -->
+    <section class="terms-content privacy-content" aria-label="Privacy Policy content">
+        <div class="terms-list">
+            <details class="terms-section" open>
+                <summary><span>1</span><strong>Information you provide</strong></summary>
+                <p>When you use the contact form, you may provide your name, email address, phone number, location, subject, and message. Please avoid sending passwords, payment details, or other sensitive information through the form.</p>
+            </details>
+            <details class="terms-section">
+                <summary><span>2</span><strong>How we use information</strong></summary>
+                <p>We use information shared through the website to understand enquiries and respond to requests. The website does not currently sell personal information or use it for advertising profiles.</p>
+            </details>
+            <details class="terms-section">
+                <summary><span>3</span><strong>Email links and contact forms</strong></summary>
+                <p>The contact form opens your device's email application with a prepared message. Your email provider then handles delivery according to its own privacy practices. The current website does not store submitted contact messages in a database.</p>
+            </details>
+            <details class="terms-section">
+                <summary><span>4</span><strong>Security and retention</strong></summary>
+                <p>We take reasonable steps to keep website information secure. Because email delivery is handled by your email provider, you should review that provider's security and retention policies.</p>
+            </details>
+            <details class="terms-section">
+                <summary><span>5</span><strong>Questions</strong></summary>
+                <p>For privacy questions, please use the <a href="{{ url_for('contact') }}">contact page</a>.</p>
+            </details>
+        </div>
+    </section>
+</main>
+{% endblock %}
